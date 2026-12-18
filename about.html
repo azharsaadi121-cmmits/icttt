@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>من نحن | المكتبة الإلكترونية</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<p class="logo">📚 المكتبة الإلكترونية</p>
+<nav aria-label="القائمة الرئيسية">
+<ul>
+<li><a href="index.html">الرئيسية</a></li>
+<li><a href="about.html" class="active">من نحن</a></li>
+<li><a href="contact.html">اتصل بنا</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>من نحن</h1>
+<section>
+<img src="images/library.png" alt="رفوف مليئة بالكتب الملونة في المكتبة">
+<p>المكتبة الإلكترونية مكتبة كتب تقع في منطقة الجمعية. رسالتنا أن نقرّب الكتاب من القارئ ونوفر له ما يحتاجه بسعر مناسب وخدمة سريعة.</p>
+</section>
+<section>
+<h2>أقسام الكتب</h2>
+<label for="searchBox">ابحث عن قسم أو كتاب</label>
+<input type="search" id="searchBox" placeholder="اكتب كلمة للبحث...">
+<table>
+<thead><tr><th>القسم</th><th>أمثلة</th></tr></thead>
+<tbody id="booksTable">
+<tr><td>كتب علمية</td><td>فيزياء، كيمياء، حاسوب</td></tr>
+<tr><td>كتب أدبية</td><td>روايات، شعر، قصص</td></tr>
+<tr><td>كتب دينية</td><td>تفسير، فقه، سيرة</td></tr>
+<tr><td>كتب أطفال</td><td>قصص مصورة، تلوين</td></tr>
+<tr><td>قرطاسية</td><td>دفاتر، أقلام</td></tr>
+</tbody>
+</table>
+<p id="noResult" class="error hidden">لا توجد نتائج مطابقة.</p>
+</section>
+</main>
+<footer>
+<p>المكتبة الإلكترونية - الجمعية - هاتف: 07887654321</p>
+</footer>
+<script src="js/script.js"></script></body></html>
